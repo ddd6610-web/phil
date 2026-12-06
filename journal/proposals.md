@@ -4683,3 +4683,9 @@ forecast centred near the book for lack of a count) and PortWatch Malacca Nov16-
 (7029629, no forecast, benchmark-unreachable) - and 5 soccer/NCAAB legs (Twente draw .065,
 Ajax, Paris FC, Atletico-Viking draw, Stetson-San Diego) got no book benchmark. Same ask: allow
 those exact hosts and the odds key for the cloud runner, or confirm cloud ticks are snippet-only.
+
+2026-12-06 00:3xZ (cloud, recurrence of the above): earthquake.usgs.gov, emsc-csem.org, portwatch.imf.org,
+services9.arcgis.com and clevelandfed.org all fail DNS from the cloud runner; odds key still absent. Cost this tick:
+USGS M5.5+ Nov30-Dec6 exact-8/11 (7402463, 7402466) and Malacca 1500+/1650+ (7389671, 7389674) got no forecast
+(benchmark-unreachable); Besiktas/Real Madrid Dec6 got no book benchmark; the CPI bet rests on a search-snippet
+nowcast because the Cleveland Fed page itself is unreachable. Same ask as above.
