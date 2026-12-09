@@ -8253,3 +8253,15 @@ contributor: CoreWeave "OpenAI" `1f7dca3d4b3a` (0.65 vs 0.455, No, +0.215).
   mid), and treat "no announced date" as the normal state of a staged release, not as evidence
   of delay. Where no analog exists, `ai-release-mid` applies as registered. Evidence is one
   event (correlated rows); score.py grades the category, not this note.
+
+## 2026-12-09 00:1xZ: "any day N+" transit rungs are a max over days (RETRO-20261209-0010)
+
+  Estimator note (how the RAW estimate is formed, not a rule on top of it): on the Nov30-Dec6
+  Hormuz "5+/6+ ships on any day" rungs I read the ~2.9/day November AVERAGE and leaned below
+  the mid three times (56611df06063 .35/.425, 10cb6d5bf7fc .27/.40, e24e4fbb0fe2 .20/.21); all
+  resolved Yes. Escorted transits cluster, so the weekly MAX of daily counts sits well above the
+  mean. Same structure as the 2026-11 any-of-N-districts note. With the PortWatch daily layer
+  unreachable (cloud DNS block), centre any-day rungs on the book, not on a monthly mean, and
+  record market-agrees unless a dated daily series is in hand. Weekly-total rungs built from
+  stale Lloyd's monthly figures also lost to the book in this batch (batch dBrier +0.038, n=12,
+  one week). Evidence is one week of correlated rows; score.py grades the category.
