@@ -8265,3 +8265,14 @@ contributor: CoreWeave "OpenAI" `1f7dca3d4b3a` (0.65 vs 0.455, No, +0.215).
   record market-agrees unless a dated daily series is in hand. Weekly-total rungs built from
   stale Lloyd's monthly figures also lost to the book in this batch (batch dBrier +0.038, n=12,
   one week). Evidence is one week of correlated rows; score.py grades the category.
+
+## 2026-12-10 00:1xZ: central-bank fade needs a fresh market-implied read (RETRO-20261210-0010)
+
+  Selection gate (not an estimation rule; it moves no recorded probability): a bet AGAINST the
+  book on a central-bank rate DECISION market requires an OIS/futures-implied probability dated
+  within 72h of placement. A stale implied read plus qualitative economist calls is forecast-only,
+  skip reason `stale-benchmark`. Evidence: 0fe7de3a8a45 BoC Dec9 No @.25 used a Nov24 OIS ~64%
+  vs a .76 book; BoC hiked (LOST -$5, row dBrier +.065). Qualitative consensus also missed the
+  BoI Sep decision (gate-2 note above). Batch context: third straight retro where leaning against
+  a liquid mid on stale/indirect inputs lost to the price (China CPI YoY 0.5-0.6 x3, YiS
+  Flavio/Lula). Small n; score.py grades econ-rates.
