@@ -8276,3 +8276,14 @@ contributor: CoreWeave "OpenAI" `1f7dca3d4b3a` (0.65 vs 0.455, No, +0.215).
   BoI Sep decision (gate-2 note above). Batch context: third straight retro where leaning against
   a liquid mid on stale/indirect inputs lost to the price (China CPI YoY 0.5-0.6 x3, YiS
   Flavio/Lula). Small n; score.py grades econ-rates.
+
+## 2026-12-11 00:1xZ: process-timing fades need a post-move dated source (RETRO-20261211-0010)
+Selection gate (not an estimation rule; record raw as usual). Generalises the 2026-12-10 central-bank gate:
+a bet that FADES a liquid book (spread <=0.02, mid >=0.75 or <=0.25) on a scheduled-process question
+(swearing-in, confidence vote, decision on a known date) needs a dated primary/news source published AFTER the
+book's last large move that shows the process slipping or failing. A generic "deals slip" prior is not one.
+Without it the row is forecast-only, skip reason `stale-benchmark`. Evidence: da0649d0fe70 Israel govt by Dec11
+No (lost -$5; book .82 already priced the ToI/Haaretz schedule I cited); 0fe7de3a8a45 BoC (lost). Passes:
+c97656b95a93 SNB No (fresh economist poll, won).
+Also (CPI ladders): use the nowcast centre for the modal bucket too; Nov CPI -0.1 rows at .32/.38 vs mids
+.43/.49 cost +0.13 dBrier each while the nowcast (-0.06) pointed at -0.1.
