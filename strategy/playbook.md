@@ -8287,3 +8287,12 @@ No (lost -$5; book .82 already priced the ToI/Haaretz schedule I cited); 0fe7de3
 c97656b95a93 SNB No (fresh economist poll, won).
 Also (CPI ladders): use the nowcast centre for the modal bucket too; Nov CPI -0.1 rows at .32/.38 vs mids
 .43/.49 cost +0.13 dBrier each while the nowcast (-0.06) pointed at -0.1.
+
+## 2026-12-12 00:1xZ: keynote words are their own utterance sub-type (RETRO-20261212-0010)
+Selection note (not an estimation rule; records raw as usual). Obama Democracy Forum keynote Dec11: the book
+priced 7 keynote words at .33-.56 each, as for a campaign rally; all 6 below-mid rows beat the mid (sum
+dBrier -0.571) and bet c2835ffba943 Michelle No won +$9.61. One event, correlated rows: this is not a base rate.
+Going forward tag non-rally speaker rows (keynote, forum, commencement) `keynote-subtype` in the forecast note so
+score/deep retros can split them from rallies. Awards: a lean against a >=.70 favourite needs a dated predictor
+(guild/critics' award or a betting consensus); without one, record market-agrees (Mina the Hollower .40 vs .70
+won, +0.27).
