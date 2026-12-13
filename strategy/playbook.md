@@ -8296,3 +8296,11 @@ Going forward tag non-rally speaker rows (keynote, forum, commencement) `keynote
 score/deep retros can split them from rallies. Awards: a lean against a >=.70 favourite needs a dated predictor
 (guild/critics' award or a betting consensus); without one, record market-agrees (Mina the Hollower .40 vs .70
 won, +0.27).
+
+## 2026-12-13 00:1xZ: two-measure resolution text resolves on the headline source (RETRO-20261213-0010)
+Selection note (not an estimation rule; records raw as usual). When a threshold market's rules name two measures of
+one quantity (election-night headline vs a later definitive figure on a different base), the primary resolution
+source line decides; do not lean against a liquid mid on the stricter measure. Without a resolver ruling, such rows
+are forecast-only, skip reason `resolution-ambiguity`. Evidence: Spain 2026 turnout >=70% rows 845c3bcc12d4 (.33/.39)
+and 39fda2b90c59 (.38/.595) shaded toward the CERA-inclusive BOE base; the Interior headline figure resolved Yes
+(sum dBrier +0.297). n=1 event.
