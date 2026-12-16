@@ -8304,3 +8304,10 @@ source line decides; do not lean against a liquid mid on the stricter measure. W
 are forecast-only, skip reason `resolution-ambiguity`. Evidence: Spain 2026 turnout >=70% rows 845c3bcc12d4 (.33/.39)
 and 39fda2b90c59 (.38/.595) shaded toward the CERA-inclusive BOE base; the Interior headline figure resolved Yes
 (sum dBrier +0.297). n=1 event.
+
+## 2026-12-16 00:0xZ: meeting markets attached to an agreed swap (RETRO-20261216-0006)
+Research note (not an estimation rule; record raw as usual). For a "Russia/Ukraine (or any pair) hold a diplomatic
+meeting by <date>" market while a prisoner/body exchange is agreed and dated: before recording below the mid, read
+the rules for whether ombudsman or negotiator contact at the handover counts, and search for it. "No meeting
+announced" is not evidence against it. Evidence: 174910e85a4a (.38 vs .605), 683c19c3d430 (.62 vs .885),
+3d04e7745475 (.70 vs .90) all resolved Yes, batch +0.439 dBrier. One event, correlated rows.
