@@ -4689,3 +4689,9 @@ services9.arcgis.com and clevelandfed.org all fail DNS from the cloud runner; od
 USGS M5.5+ Nov30-Dec6 exact-8/11 (7402463, 7402466) and Malacca 1500+/1650+ (7389671, 7389674) got no forecast
 (benchmark-unreachable); Besiktas/Real Madrid Dec6 got no book benchmark; the CPI bet rests on a search-snippet
 nowcast because the Cleveland Fed page itself is unreachable. Same ask as above.
+
+2026-12-17 00:0xZ (cloud, recurrence): WebFetch blocked again on cnbc.com, investinglive.com, wikipedia.org, capitalfm.com,
+middleeasteye.net, rollingstone.com, ambito.com, thestar.com.my, boxofficepro.com and the CNN F&G data endpoint; odds key
+still absent. Cost this tick: F&G Dec18/24 brackets rest on unverified snippet levels (no live value); Max Martin attendance
+(941765) could not be checked against the guest-list pages; SF Dons vs Texas State got no benchmark (no forecast). Scan:
+mentions-tag and commodities-tag returned 0 again and 893 v2 markets were skipped for missing token ids. Same ask as above.
