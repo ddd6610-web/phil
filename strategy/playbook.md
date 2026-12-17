@@ -8311,3 +8311,10 @@ meeting by <date>" market while a prisoner/body exchange is agreed and dated: be
 the rules for whether ombudsman or negotiator contact at the handover counts, and search for it. "No meeting
 announced" is not evidence against it. Evidence: 174910e85a4a (.38 vs .605), 683c19c3d430 (.62 vs .885),
 3d04e7745475 (.70 vs .90) all resolved Yes, batch +0.439 dBrier. One event, correlated rows.
+
+## 2026-12-17 00:0xZ: status-quo continuation markets need a dated catalyst to fade (RETRO-20261217-0005)
+Research note (not an estimation rule; record raw as usual). For "<state> continues through <date>" markets
+(ceasefire holds, no closure, no shutdown) over a window of ~2 weeks or less, recording below the mid needs a dated,
+specific breaking catalyst found in research; generic fragility headlines are already priced. Evidence: four US x
+Iran ceasefire-through-Nov30 rows (.68/.78, .42/.52, .50/.68, .62/.73) all resolved Yes, sum +0.379 dBrier; same
+direction as the 2026-12-16 meeting-ladder note. One event, correlated rows: not a base rate.
