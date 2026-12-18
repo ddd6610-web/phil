@@ -8318,3 +8318,10 @@ Research note (not an estimation rule; record raw as usual). For "<state> contin
 specific breaking catalyst found in research; generic fragility headlines are already priced. Evidence: four US x
 Iran ceasefire-through-Nov30 rows (.68/.78, .42/.52, .50/.68, .62/.73) all resolved Yes, sum +0.379 dBrier; same
 direction as the 2026-12-16 meeting-ladder note. One event, correlated rows: not a base rate.
+
+## 2026-12-18 00:0xZ: the last data print before a central-bank decision is a dated catalyst (RETRO-20261218-0005)
+Research note (not an estimation rule; record raw as usual). Complement to the 2026-12-17 note: a scheduled data
+release in the final days before a rate decision (CPI, labour) is a dated catalyst; when it surprises against the
+priced move, re-forecast that cycle and record the shift even if it stays below min_edge. Evidence: BoE Dec17 hike
+rows a6663aaf6970 (.74/.775), 5f634a9aaafc (.82/.835), e24b6fa50546 (.74/.785, after soft Nov CPI) all resolved No
+(hold), sum -0.147 dBrier. One meeting: not a base rate.
