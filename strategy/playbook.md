@@ -8325,3 +8325,10 @@ release in the final days before a rate decision (CPI, labour) is a dated cataly
 priced move, re-forecast that cycle and record the shift even if it stays below min_edge. Evidence: BoE Dec17 hike
 rows a6663aaf6970 (.74/.775), 5f634a9aaafc (.82/.835), e24b6fa50546 (.74/.785, after soft Nov CPI) all resolved No
 (hold), sum -0.147 dBrier. One meeting: not a base rate.
+
+## 2026-12-19 00:0xZ: a stale analyst-survey consensus is not a catalyst (RETRO-20261219-0005)
+Research note (not an estimation rule; record raw as usual). Companion to the 2026-12-18 note: for a central-bank
+decision, lean off the book only on evidence dated AFTER the latest survey (a fresh print, board speech, minutes).
+A survey consensus (EOF, EME, Reuters poll) taken weeks earlier is already in the price; when my own listed inputs
+(rising CPI, a split board) contradict it, do not lean with the survey. Evidence: BanRep Dec18 hike; rows
+c07a8f2b972f (increase .30/.35, Yes) and 07f5d924d7b4 (no change .68/.655, No), sum +0.103 dBrier. One meeting.
