@@ -4695,3 +4695,10 @@ middleeasteye.net, rollingstone.com, ambito.com, thestar.com.my, boxofficepro.co
 still absent. Cost this tick: F&G Dec18/24 brackets rest on unverified snippet levels (no live value); Max Martin attendance
 (941765) could not be checked against the guest-list pages; SF Dons vs Texas State got no benchmark (no forecast). Scan:
 mentions-tag and commodities-tag returned 0 again and 893 v2 markets were skipped for missing token ids. Same ask as above.
+
+2026-12-20 00:1xZ (cloud, recurrence): proxy 403/DNS on ec.europa.eu (Eurostat API), home.treasury.gov, fred.stlouisfed.org,
+stooq.com, query1.finance.yahoo.com, en.wikipedia.org. Cost this tick: EU emergency diesel 31Mt (5204869) forecast rests on
+Jun-2026 snippet levels while the book likely sees Jul-Oct Eurostat prints (recorded .60 vs .80, vetoed); 2y 4.90 touch
+(5194888) has no par-curve series (2026 max 4.92 Sep28 unverified as a par print); NVDA $4T leg (6976744) has no close after
+Dec17. Scan: mentions-tag 0 again, 996 v2 markets skipped for missing token ids. Same ask: allow those exact data hosts for
+the cloud runner (they are official/primary resolution sources), and fix v2 token-id extraction in core/scan.py.
