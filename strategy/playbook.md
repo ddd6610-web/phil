@@ -8332,3 +8332,11 @@ decision, lean off the book only on evidence dated AFTER the latest survey (a fr
 A survey consensus (EOF, EME, Reuters poll) taken weeks earlier is already in the price; when my own listed inputs
 (rising CPI, a split board) contradict it, do not lean with the survey. Evidence: BanRep Dec18 hike; rows
 c07a8f2b972f (increase .30/.35, Yes) and 07f5d924d7b4 (no change .68/.655, No), sum +0.103 dBrier. One meeting.
+
+## 2026-12-23 00:0xZ: a scheduled launch with backup days inside the window is not a fade (RETRO-20261223-0005)
+Research note (not an estimation rule; record raw as usual). For count/deadline markets that hinge on one
+scheduled launch (Starship, NG, a product ship date) whose primary date plus published backup days all sit inside
+the resolution window, a single scrub is not evidence the window will be missed; bet against the launch only with a
+dated slip past the window (FAA/range notice, vehicle damage). Evidence: bet 9986a26c8c34 (<5 Starship to space
+Yes, est .19 vs .12) lost after F16 flew in the Dec21 backup window; forecast 3bc36c169747 (F16 by Dec21, OVV .65)
+resolved Yes the same week. product-release bets now n=2, both lost. Two rows, one vehicle: not a base rate.
