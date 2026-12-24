@@ -5734,6 +5734,8 @@ statement vs printed value, 2024 on) so the carve-out can be tested on
 it; if wrong, record that "running at about" is looser than the
 Powell-era formula and stop treating it as a staff point estimate.
 
+Nov 2026 data point (RETRO-20261224-0005, n=1, research note, not a rule): post-CPI bank core-PCE trackers (GS 0.18, BofA 0.21 m/m) called the rounded 0.2 print while the book priced 0.3 at .26 after three straight 0.3 prints; bet ddda96ad05aa No 0.3 won. Keep quoting the trackers as the benchmark for core MoM legs; the headline legs settled 0.1 m/m (my 0.0-or-less rows at .35-.48 were too high).
+
 **Mech, same cycle (3 market-aware + 1 paired v4, all off-chain first
 try, context delivered: `market_prob_seen` equalled the sent price on all
 three).** The tool's retrieval missed the decisive current fact on every
