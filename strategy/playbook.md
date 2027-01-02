@@ -8342,3 +8342,13 @@ the resolution window, a single scrub is not evidence the window will be missed;
 dated slip past the window (FAA/range notice, vehicle damage). Evidence: bet 9986a26c8c34 (<5 Starship to space
 Yes, est .19 vs .12) lost after F16 flew in the Dec21 backup window; forecast 3bc36c169747 (F16 by Dec21, OVV .65)
 resolved Yes the same week. product-release bets now n=2, both lost. Two rows, one vehicle: not a base rate.
+
+## 2027-01-02 00:0xZ: Parcl zero-crossing kill switch fired (RETRO-20270102-0000)
+Bet 3989eabf623a (Parcl NYC >= $510K Dec31 Yes @0.24, est .98) LOST: NYC resolved in $445-458K, ~-33%
+in 90 days vs the -11.9% worst 2020-26 move cited at entry; all 8 metros resolved in their low legs
+(74 forecast rows, own brier .172 vs market .106). Per the DEEP-2026-10-03 pre-registered kill switch:
+(1) Parcl housing-index markets are FORECAST-ONLY (no bets) until an operator-visible deep retro
+reinstates them with evidence; (2) the zero-crossing exemption from the > 0.10 outside-view veto is
+WITHDRAWN for every validated feed (Parcl, USGS, PortWatch) - a "zero historical crossings" tail read
+measures path risk, not level/methodology risk, so it gets no veto exemption; (3) a freshly seeded ladder
+placed far from the live index is treated as information about the resolution basis, not as a mispricing.
